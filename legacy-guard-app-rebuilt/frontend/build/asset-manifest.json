@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b1a2399a.css",
+    "main.js": "/static/js/main.962bb29a.js",
+    "static/media/lock-icon.png": "/static/media/lock-icon.26291953de664e6cc31d.png",
+    "static/media/upload-icon.jpg": "/static/media/upload-icon.d7b24236636a74fb8788.jpg",
+    "index.html": "/index.html",
+    "main.b1a2399a.css.map": "/static/css/main.b1a2399a.css.map",
+    "main.962bb29a.js.map": "/static/js/main.962bb29a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1a2399a.css",
+    "static/js/main.962bb29a.js"
+  ]
+}

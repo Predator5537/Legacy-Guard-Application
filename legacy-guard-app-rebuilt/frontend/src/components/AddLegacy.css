@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f2f2;
+}
+
+.add-beneficiary-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.legacy-card {
+  background-color: #eaf0ff;
+  padding: 2rem 2.5rem;
+  width: 90%;
+  max-width: 700px;
+  min-height: 600px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.legacy-header {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+/* .legacy-header::before {
+  content: '←';
+  margin-right: 10px;
+  font-size: 20px;
+  color: #333;
+} */
+
+.legacy-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.legacy-body input[type="text"],
+.legacy-body input[type="date"] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.date-field-wrapper {
+  position: relative;
+}
+
+.date-field-wrapper input[type="date"] {
+  padding: 24px 14px 8px 14px;
+}
+
+.date-field-label {
+  position: absolute;
+  top: 8px;
+  left: 15px;
+  font-size: 12px;
+  background: white;
+  color: #666;
+  padding: 0 4px;
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+  background: #ffffff;
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  color: #777;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.upload-icon {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 6px;
+}
+
+.upload-text {
+  margin-top: 2px;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+/* Selected Attorney Section */
+.selected-attorney-preview {
+  margin-top: 1.5rem;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.selected-attorney-preview img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.selected-attorney-preview h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.selected-attorney-preview p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Main Buttons Section */
+.main-action {
+  width: 100%;
+  padding: 12px;
+  background-color: #6c63ff;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.main-action:hover {
+  background-color: #574ce3;
+}
+
+.btn-group {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-primary,
+.btn-secondary {
+  flex: 1;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: #6c63ff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #574ce3;
+}
+
+.btn-secondary {
+  background-color: #e0e7ff;
+  color: #1e3a8a;
+}
+
+.btn-secondary:hover {
+  background-color: #c7d2fe;
+}
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  margin-right: 10px;
+  cursor: pointer;
+  color: #333;
+}

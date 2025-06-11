@@ -1,0 +1,81 @@
+.create-locker-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.create-locker-page h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.create-locker-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 700px;
+  background-color: #eaf0ff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create-locker-page input,
+.create-locker-page textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  resize: none;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left; /* <- this will center the placeholder text */
+}
+
+
+.create-locker-page button {
+  background-color: #6580F3;
+  color: white;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.password-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.upload-section {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.upload-box {
+  display: inline-block;
+  padding: 1rem;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-box div {
+  font-size: 1.5rem;
+}
+
+.upload-box span {
+  display: block;
+  margin-top: 0.5rem;
+}

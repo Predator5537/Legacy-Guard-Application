@@ -1,0 +1,174 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #eaf0ff;
+  padding: 2rem 2.5rem;
+  width: 90%;
+  max-width: 700px;
+  min-height: 600px;   /* <-- Add this line */
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Proper spacing inside */
+}
+
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+  color: #333;
+  cursor: pointer;
+}
+
+.locker-info h2 {
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 0.2rem;
+}
+
+.locker-info p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1.2rem;
+}
+
+.section {
+  margin-top: 1.5rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.section h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.editable-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 0.6rem;
+}
+
+.editable-item input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.editable-item a {
+  flex: 1;
+  padding: 10px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: #333;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.add-password-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+button.primary,
+button.secondary,
+button.ghost {
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #6c63ff;
+  color: white;
+}
+
+.primary:hover {
+  background-color: #574ce3;
+}
+
+.secondary {
+  background-color: #e0e7ff;
+  color: #1e3a8a;
+}
+
+.secondary:hover {
+  background-color: #c7d2fe;
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.icon-button,
+.icon-btn {
+  background-color: #e0e7ff;
+  color: #6c63ff;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-icon {
+  background-color: #facc15;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
